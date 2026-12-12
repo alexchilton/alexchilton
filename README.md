@@ -10,7 +10,7 @@ All public repositories, grouped by topic. Forks of other people's material are 
 |---|---|
 | [ml-competitions](https://github.com/alexchilton/ml-competitions) | Open ML competitions on every platform, sorted by type and technique, refreshed daily. Labels come from a local model and are best guesses. |
 | [kaggley](https://github.com/alexchilton/kaggley) | Kaggle notebooks: Playground S6E11 fraud, NeurIPS 2025 Polymer Challenge, house prices, SimCLR on Titanic, PINNs. |
-| [kaggle_survivor_comp](https://github.com/alexchilton/kaggle_survivor_comp) | Kaggle HCT survival analysis: XGBoost with a custom C-index that penalises disparity between racial groups (0.6766 CV). |
+| [kaggley/equity-post-hct-survival-predictions](https://github.com/alexchilton/kaggley/tree/main/equity-post-hct-survival-predictions) | Kaggle HCT survival analysis: XGBoost with a custom C-index that penalises disparity between racial groups (0.6766 CV). |
 | [kaggriculture](https://github.com/alexchilton/kaggriculture) | Agent for the Kaggle Kaggriculture farming sim: JAX simulator, PPO self-play, and the measurement that closed each of nine approaches. |
 | [wundernn-connectome](https://github.com/alexchilton/wundernn-connectome) | Alpha Connectome (wundernn.io): two fused GRUs in one ONNX graph, public score 0.65936. Archived, large files in a release. |
 | [genai4good](https://github.com/alexchilton/genai4good) | Zindi GenAI for Good Challenge, Cities Edition: a code agent that answers municipal data questions with a small local model. Competition ends 2026-12-13. |
@@ -28,7 +28,6 @@ All public repositories, grouped by topic. Forks of other people's material are 
 | [rag-comparison-framework](https://github.com/alexchilton/rag-comparison-framework) | Standard, agentic, graph and corrective RAG side by side, with evaluation metrics. |
 | [eu-ai-act-article10-hr-bias](https://github.com/alexchilton/eu-ai-act-article10-hr-bias) | EU AI Act Article 10 for HR systems: demographic parity, four-fifths rule, bias-injection tests. Synthetic data only. |
 | [Math_tutorial_random_learning_and_depth](https://github.com/alexchilton/Math_tutorial_random_learning_and_depth) | Math and statistics notebooks: estimation, linear algebra, matrix calculus, regression and further topics. |
-| [benchmarking_harnesses](https://github.com/alexchilton/benchmarking_harnesses) | vLLM, SGLang and TurboQuant benchmarks for Qwen3-4B on an RTX 3080 laptop GPU under WSL2, with every setup fix recorded. |
 | [paper_labs](https://github.com/alexchilton/paper_labs) | Eight landmark LLM papers (attention to softmax fixes) rebuilt as runnable laptop notebooks: mechanism, measurement, questions. |
 | [physics-video-detect](https://github.com/alexchilton/physics-video-detect) | Can physics and motion errors (floating, teleporting, swimming textures) tell real video from AI-generated video? Optical-flow statistics and V-JEPA 2 surprise against learned detectors. |
 
@@ -40,9 +39,8 @@ All public repositories, grouped by topic. Forks of other people's material are 
 | [CAS_NLP_Module3_Calibre_Project](https://github.com/alexchilton/CAS_NLP_Module3_Calibre_Project) | MCP server for Calibre libraries: semantic search, duplicate detection, ISBN tools, Claude Desktop. CAS NLP Module 3. |
 | [CAS_NLP_MODULE4_GRPO](https://github.com/alexchilton/CAS_NLP_MODULE4_GRPO) | GRPO training for Wordle: three failure modes across GPT-2, Qwen 2.5-3B and Gemma 3 4B. CAS NLP Module 4. |
 | [TopicAnalysis](https://github.com/alexchilton/TopicAnalysis) | Multilingual sentiment and topic dashboard: BERTopic, XLM-RoBERTa, FastAPI, React, OpenTelemetry. |
-| [fine_tuning_tiny_llama_with_garden_questions](https://github.com/alexchilton/fine_tuning_tiny_llama_with_garden_questions) | LoRA fine-tune of TinyLlama-1.1B on gardening Q&A: BLEU +268%, ROUGE-1 +77% over the base model. |
+| [kaggley/fine-tuning-ai-gardenwise](https://github.com/alexchilton/kaggley/tree/main/fine-tuning-ai-gardenwise) | LoRA fine-tune of TinyLlama-1.1B on gardening Q&A: BLEU +268%, ROUGE-1 +77% over the base model. |
 | [useful_agents](https://github.com/alexchilton/useful_agents) | Local agents on Qwen3.5-35B-A3B via llama.cpp, starting with a Calibre library manager that writes Python at run time. |
-| [webmcp-poc](https://github.com/alexchilton/webmcp-poc) | WebMCP proof of concept: extract data from a document and fill a multi-tab web form with an agent. |
 | [apertus_demo_hf](https://github.com/alexchilton/apertus_demo_hf) | Gradio retrieval demo over Swiss legal documents with the Apertus 8B model and the HuggingFace Inference API. |
 
 ## University of Bern (CAS)
@@ -59,9 +57,7 @@ All public repositories, grouped by topic. Forks of other people's material are 
 
 | Repo | What it is |
 |---|---|
-| [bath_module1](https://github.com/alexchilton/bath_module1) | Programming module: an Enigma machine simulator with five code-breaking challenges. |
-| [bath_module_2_math_methods](https://github.com/alexchilton/bath_module_2_math_methods) | Mathematical methods for AI: logic, sets, linear algebra, calculus, probability, inference. |
-| [assignment1_2_applications](https://github.com/alexchilton/assignment1_2_applications) | Applications of AI: a CSV parser written from scratch (RFC 4180), then sentiment classification from Naive Bayes to Longformer with LoRA. |
+| [bath-coursework](https://github.com/alexchilton/bath-coursework) | Bath MSc AI coursework: [programming](https://github.com/alexchilton/bath-coursework/tree/main/bath_module1) (an Enigma machine simulator with five code-breaking challenges), [mathematical methods](https://github.com/alexchilton/bath-coursework/tree/main/bath_module_2_math_methods) (logic, linear algebra, calculus, probability, inference), and [applications of AI](https://github.com/alexchilton/bath-coursework/tree/main/assignment1_2_applications) (a CSV parser from scratch, then sentiment classification from Naive Bayes to Longformer with LoRA). |
 
 ## Other
 
@@ -69,7 +65,7 @@ All public repositories, grouped by topic. Forks of other people's material are 
 |---|---|
 | [NN-car-racing](https://github.com/alexchilton/NN-car-racing) | DQN agent with a CNN that learns CarRacing from pixels. Built for an apprentice training course. |
 | [online-courses](https://github.com/alexchilton/online-courses) | Notes and exercises from Coursera and Hugging Face courses. |
-| [oss-scan-demo](https://github.com/alexchilton/oss-scan-demo) | Semgrep SAST and FOSSA licence scanning in GitHub Actions. |
+| [demos](https://github.com/alexchilton/demos) | Small demos: [Semgrep and FOSSA scanning in GitHub Actions](https://github.com/alexchilton/demos/tree/main/oss-scan-demo), a [WebMCP document-to-form agent](https://github.com/alexchilton/demos/tree/main/webmcp-poc), and [vLLM, SGLang and TurboQuant benchmarks](https://github.com/alexchilton/demos/tree/main/benchmarking_harnesses) for Qwen3-4B on an RTX 3080 laptop GPU. |
 | [alexchilton.github.io](https://github.com/alexchilton/alexchilton.github.io) | This site (Jekyll). |
 | [alexchilton](https://github.com/alexchilton/alexchilton) | The profile README. |
 
