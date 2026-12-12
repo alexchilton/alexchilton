@@ -97,15 +97,15 @@ All public repositories, grouped by topic. Forks of other people's material are 
 
 ## Education
 
-- **CAS in Applied NLP**, University of Bern *(in progress)*
+- **CAS in Applied NLP**, University of Bern
 - **CAS in Advanced Machine Learning**, University of Bern
 - **Applications of AI (CM500329)**, University of Bath
 - **Principles of Programming**, University of Bath
 
-## Certifications *(in progress)*
+## Certifications
 
-- GitHub Advanced Security (GH500)
-- Claude Certified Architect, Foundations
+- GitHub Advanced Security (GH-500)
+- Claude Certified Architect, Foundations *(in progress)*
 
 ## Stack
 
