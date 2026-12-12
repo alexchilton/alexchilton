@@ -29,6 +29,8 @@ All public repositories, grouped by topic. Forks of other people's material are 
 | [eu-ai-act-article10-hr-bias](https://github.com/alexchilton/eu-ai-act-article10-hr-bias) | EU AI Act Article 10 for HR systems: demographic parity, four-fifths rule, bias-injection tests. Synthetic data only. |
 | [Math_tutorial_random_learning_and_depth](https://github.com/alexchilton/Math_tutorial_random_learning_and_depth) | Math and statistics notebooks: estimation, linear algebra, matrix calculus, regression and further topics. |
 | [benchmarking_harnesses](https://github.com/alexchilton/benchmarking_harnesses) | vLLM, SGLang and TurboQuant benchmarks for Qwen3-4B on an RTX 3080 laptop GPU under WSL2, with every setup fix recorded. |
+| [paper_labs](https://github.com/alexchilton/paper_labs) | Eight landmark LLM papers (attention to softmax fixes) rebuilt as runnable laptop notebooks: mechanism, measurement, questions. |
+| [physics-video-detect](https://github.com/alexchilton/physics-video-detect) | Can physics and motion errors (floating, teleporting, swimming textures) tell real video from AI-generated video? Optical-flow statistics and V-JEPA 2 surprise against learned detectors. |
 
 ## LLM apps and agents
 
